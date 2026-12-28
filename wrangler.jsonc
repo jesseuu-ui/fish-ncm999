@@ -1,0 +1,11 @@
+{
+  // 一键部署配置：KV 会自动创建，cron 每分钟跑一次
+  "name": "fish-ncm999",
+  "main": "dist/worker.js",
+  "compatibility_date": "2025-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "kv_namespaces": [{ "binding": "KV","id": "de758c7dd96f404a87de5f47f8c85345" }],
+  "triggers": { "crons": ["* * * * *"] },
+  "observability": { "enabled": false }
+}
